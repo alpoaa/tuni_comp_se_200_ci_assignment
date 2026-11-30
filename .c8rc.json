@@ -1,0 +1,18 @@
+{
+  "all": true,
+  "include": [
+    "src/add.js",
+    "src/capitalize.js",
+    "src/ceil.js",
+    "src/chunk.js",
+    "src/clamp.js",
+    "src/filter.js",
+    "src/get.js",
+    "src/isEmpty.js",
+    "src/toFinite.js",
+    "src/toNumber.js"
+  ],
+  "exclude": ["src/.internal/**"],
+  "reporter": ["text", "lcov", "html"],
+  "reports-dir": "coverage"
+}
