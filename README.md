@@ -1,6 +1,7 @@
 # tuni_comp_se_200_ci_assignment
 
-<!-- TODO (Issue 3): add the GitHub Actions and Coveralls badges here -->
+[![CI](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/actions/workflows/ci.yml/badge.svg)](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/actions/workflows/ci.yml)
+[![Coverage Status](https://coveralls.io/repos/github/alpoaa/tuni_comp_se_200_ci_assignment/badge.svg?branch=main)](https://coveralls.io/github/alpoaa/tuni_comp_se_200_ci_assignment?branch=main)
 
 Repository for the Tuni COMP.SE.200 Software Testing CI assignment (Group 17).
 It contains unit tests for a JavaScript utility library that may be used in a food e-commerce store, a CI pipeline (GitHub Actions) and coverage reporting (Coveralls).
@@ -29,13 +30,23 @@ npm ci
 npm test
 ```
 
+An HTML report (`mochawesome-report/report.html`) is created with:
+
+```bash
+npm run test:report
+```
+
 ## Test coverage
 
 ```bash
 npm run coverage
 ```
 
-`src/.internal/` is excluded from the coverage report.
+`src/.internal/` is excluded from the coverage report. The HTML report is written to `coverage/index.html`.
+
+## Continuous integration
+
+GitHub Actions (`.github/workflows/ci.yml`) runs on every push and on pull requests to `main`: it installs dependencies, runs the tests with coverage, uploads the coverage to Coveralls and stores the HTML reports as a build artifact. Reports are produced even when tests fail.
 
 ## Tested files
 
