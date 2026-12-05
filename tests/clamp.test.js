@@ -30,7 +30,7 @@ describe("clamp - unit tests for the clamp function", () => {
     expect(clamp(3, NaN, 5)).to.equal(3);
   });
 
-  it("uses 0 upper bound when lower bound is NaN", () => {
+  it("uses 0 upper bound when upper bound is NaN", () => {
     expect(clamp(3, -5, NaN)).to.equal(0);
   });
 
