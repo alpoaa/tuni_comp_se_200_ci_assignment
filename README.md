@@ -19,7 +19,7 @@ It contains unit tests for a JavaScript utility library that may be used in a fo
 | Branching, commit and pull request rules, test naming | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Notes on the AI-assisted tests | [docs/ai-assisted-testing.md](docs/ai-assisted-testing.md) |
 | Test report boilerplate (one file per report section) | [docs/report/](docs/report) |
-| Bug reports | [GitHub Issues](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/issues) |
+| Bug reports | [Bug issues view](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/issues/views/MDQ6VmlldzM3NjU5) (open and fixed), all [GitHub Issues](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/issues) |
 | Coverage report | [Coveralls](https://coveralls.io/github/alpoaa/tuni_comp_se_200_ci_assignment?branch=main) |
 
 ### Test suites

@@ -25,11 +25,13 @@ Long lists, tables, printouts and screenshots. Refer to each appendix from the m
 
 ## Appendix D: Bug reports
 
-Full text of every bug report, copied from GitHub Issues (or screenshots), with the link:
+Full text of every bug report, copied from GitHub Issues (or screenshots), with the link. Overview of all bugs (open and fixed): shared GitHub view [Bug issues](https://github.com/alpoaa/tuni_comp_se_200_ci_assignment/issues/views/MDQ6VmlldzM3NjU5).
 
+- [ ] Screenshot of the Bug issues view (it changes over time, so take it just before submitting)
 - [ ] BUG-1 `filter` returns `[[]]` (#20)
-- [ ] BUG-2 `add` string concatenation (TODO issue number)
-- [ ] Reports for bugs found in the remaining files (TODO)
+- [ ] BUG-2 `chunk` overwrites previously generated chunks (#26)
+- [ ] BUG-3 `clamp` returns incorrect clamps (#31)
+- [ ] Observation: `add` string concatenation (plan deviation, not filed as an issue)
 
 ## Appendix E: AI-assisted testing material
 

@@ -83,7 +83,7 @@ Verify each item and add others you remember:
 - The plan says tests are in `test/`. The repository uses `tests/`.
 - Mochawesome was added (not in the plan's tool list as a selected tool).
 - Coverage is measured only for the ten selected files (`.c8rc.json`), so the figure matches the plan's 80 % goal for the selected files.
-- Plan test cases TC-07 (`add("5", "6")`) and TC-11 (`add(4, "xyz")`) expected `11` and `NaN`. The library concatenates strings (`"56"`, `"4xyz"`). The implemented tests follow the actual behaviour and have a "Plan deviation" comment. See bug report for `add` in `05-findings-and-conclusions.md`.
+- Plan test cases TC-07 (`add("5", "6")`) and TC-11 (`add(4, "xyz")`) expected `11` and `NaN`. The library concatenates strings (`"56"`, `"4xyz"`). The implemented tests follow the actual behaviour and have a "Plan deviation" comment. See the `add` observation in `05-findings-and-conclusions.md` (section 5.2).
 - The CI workflow runs on all pushes and pull requests to `main`, the plan said "pushes and pull requests".
 - TODO: list other deviations (e.g. tests added for the remaining files, isolated tests with stubs, changes to the prioritised list).
 
