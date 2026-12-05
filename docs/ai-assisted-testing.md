@@ -72,7 +72,7 @@ The buggy-`filter` check was done by temporarily putting the original line back 
 
 ## 4. Oracle
 
-- Self-designed suites: the JSDoc in the source, the test plan (Appendix 4 and 5) and general expectations of the function. Where the plan disagreed with the source (TC-07, TC-11), the source behaviour was used and the deviation is commented in the test (see BUG-2 in the plan).
+- Self-designed suites: the JSDoc in the source, the test plan (Appendix 4 and 5) and general expectations of the function. Where the plan disagreed with the source (TC-07, TC-11), the source behaviour was used and the deviation is commented in the test (see the `add` observation in `docs/report/05-findings-and-conclusions.md`).
 - AI-assisted suites: the AI read the source code and derived the expectations from the implementation. The oracle is therefore the code itself, plus the AI's knowledge of JavaScript coercion rules.
 
 Consequence: tests generated from the implementation cannot reveal that the implementation is wrong. They pass as soon as the code does what it does. For `add` they treat string concatenation (`add("5", "6") === "56"`) as correct behaviour. They did not flag it as a risk for prices. This was only caught by the self-designed plan expectation (TC-07), written from the user's point of view.
