@@ -21,9 +21,13 @@ function clamp(number, lower, upper) {
   upper = +upper
   lower = lower === lower ? lower : 0
   upper = upper === upper ? upper : 0
+  // bug/31: Correct clamp boundary checks.
+  // Previously values within the valid range and values above the upper bound
+  // could be incorrectly replaced with the lower bound. The comparison logic
+  // was updated to correctly clamp values between lower and upper bounds.
   if (number === number) {
-    number = number >= upper ? number : upper
-    number = number <= lower ? number : lower
+    number = number <= upper ? number : upper
+    number = number >= lower ? number : lower
   }
   return number
 }
